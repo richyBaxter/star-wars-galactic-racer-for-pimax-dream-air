@@ -23,9 +23,12 @@
    ```
    FrameworkConfig_EnableL3R3Toggle=true
    FrameworkConfig_L3R3LongPress=true
+   OpenXR_ResolutionScale=0.750000
+   VR_Compatibility_SWGRLetterboxingFix=true
    ```
 
-   With the long press, a quick accidental L3+R3 during a race no longer opens the UEVR menu.
+   With the long press, a quick accidental L3+R3 during a race no longer opens the UEVR menu. A resolution scale of 0.75 gave 3820 x 3067 per eye on a Pimax Dream Air (1.0 gave 5106 x 4100). The letterboxing fix is joeyhodge's option for the right eye going black in cinematic shots; add the line if it is not in the file. These are the values the launcher was tested with.
+4. Close the UEVR menu with Insert (or a long L3+R3), not with the window's X: the X only collapses it, and a collapsed menu is still open and still takes the gamepad.
 
 ## Usage
 
