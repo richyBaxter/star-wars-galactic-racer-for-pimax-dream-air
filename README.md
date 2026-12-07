@@ -28,7 +28,7 @@
    ```
 
    With the long press, a quick accidental L3+R3 during a race no longer opens the UEVR menu. A resolution scale of 0.75 gave 3820 x 3067 per eye on a Pimax Dream Air (1.0 gave 5106 x 4100). The letterboxing fix is joeyhodge's option for the right eye going black in cinematic shots; add the line if it is not in the file. These are the values the launcher was tested with.
-4. Close the UEVR menu with Insert (or a long L3+R3), not with the window's X: the X only collapses it, and a collapsed menu is still open and still takes the gamepad.
+4. Close the UEVR menu with Insert (or a press of L3+R3), not with the window's X: the X only collapses it, and a collapsed menu is still open and still takes the gamepad.
 
 ## Usage
 
@@ -45,14 +45,13 @@ Optional parameters (pass them to the `.cmd` or the `.ps1`):
 
 Example: `Launch-GalacticRacerVR.cmd -AudioDevice "Speakers" -MaxGpu0UsedMiB 16000`
 
-To recentre the view with the gamepad: hold L3+R3 to open the UEVR menu, hold RT and press Y, then hold L3+R3 to close the menu.
+To recentre the view with the gamepad: hold L3+R3 to open the UEVR menu, hold RT and press Y, then press L3+R3 to close the menu.
 
 ## Known limits
 
 As tested on 7 December 2026 against game build Auto-399168 (Steam build 27200067):
 
 - The right eye can go black in transitions, such as the race start and crash replays.
-- Post-race screens can crash the game.
 - Frame rate was around 35-42 fps in races at 90 Hz on an RTX 4090 at UEVR resolution scale 0.75.
 - DLSS upscaling and frame generation caused crashes.
 - The optional NoBlackBars pak from the profile stopped the game launching after the 7 December update.
